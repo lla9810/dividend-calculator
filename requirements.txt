@@ -1,0 +1,4 @@
+flask
+baostock
+pandas
+gunicorn
